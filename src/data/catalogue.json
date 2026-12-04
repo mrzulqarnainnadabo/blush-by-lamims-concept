@@ -23,7 +23,12 @@
         }
       ],
       "plus_size_surcharge_ngn": 30000,
-      "instagram_url": "https://www.instagram.com/p/Das08ZRDB73/"
+      "instagram_url": "https://www.instagram.com/p/Das08ZRDB73/",
+      "instagram_urls": {
+        "primary_post": "https://www.instagram.com/p/Das08ZRDB73/",
+        "reel": "https://www.instagram.com/reel/DaszuJis_QP/",
+        "variant_post": "https://www.instagram.com/p/DasyETIDFrm/"
+      }
     },
     {
       "id": "look-02-lavenda-set",
@@ -44,7 +49,11 @@
         }
       ],
       "plus_size_surcharge_ngn": 30000,
-      "instagram_url": "https://www.instagram.com/p/Das-DdHDJLl/"
+      "instagram_url": "https://www.instagram.com/p/Das-DdHDJLl/",
+      "instagram_urls": {
+        "primary_post": "https://www.instagram.com/p/Das-DdHDJLl/",
+        "variant_post": "https://www.instagram.com/p/Das73urDJJB/"
+      }
     },
     {
       "id": "look-03-lumi-kaftan",
@@ -65,7 +74,12 @@
         }
       ],
       "plus_size_surcharge_ngn": 30000,
-      "instagram_url": "https://www.instagram.com/p/Dau72__Maqn/"
+      "instagram_url": "https://www.instagram.com/p/Dau72__Maqn/",
+      "instagram_urls": {
+        "primary_post": "https://www.instagram.com/p/Dau72__Maqn/",
+        "reel": "https://www.instagram.com/reel/DauyE3zMCwX/",
+        "variant_post": "https://www.instagram.com/p/Dauwmv2sJbi/"
+      }
     },
     {
       "id": "look-04-meadow-boubou",
@@ -86,7 +100,12 @@
         }
       ],
       "plus_size_surcharge_ngn": 30000,
-      "instagram_url": "https://www.instagram.com/p/DavLUK4DCWQ/"
+      "instagram_url": "https://www.instagram.com/p/DavLUK4DCWQ/",
+      "instagram_urls": {
+        "primary_post": "https://www.instagram.com/p/DavLUK4DCWQ/",
+        "reel": "https://www.instagram.com/reel/DavHHfoMYNv/",
+        "variant_post": "https://www.instagram.com/p/DavB6zTjEV7/"
+      }
     },
     {
       "id": "look-05-camellia-set",
@@ -107,7 +126,11 @@
         }
       ],
       "plus_size_surcharge_ngn": 30000,
-      "instagram_url": "https://www.instagram.com/p/DavnUTKjHXn/"
+      "instagram_url": "https://www.instagram.com/p/DavnUTKjHXn/",
+      "instagram_urls": {
+        "primary_post": "https://www.instagram.com/p/DavnUTKjHXn/",
+        "reel": "https://www.instagram.com/reel/DavjrJeMUp9/"
+      }
     },
     {
       "id": "look-06-queen-of-the-night-and-dawn",
@@ -128,7 +151,11 @@
         }
       ],
       "plus_size_surcharge_ngn": 30000,
-      "instagram_url": "https://www.instagram.com/p/DaxgJsjjNmA/"
+      "instagram_url": "https://www.instagram.com/p/DaxgJsjjNmA/",
+      "instagram_urls": {
+        "primary_post": "https://www.instagram.com/p/DaxgJsjjNmA/",
+        "reel": "https://www.instagram.com/reel/DaxSnk_se8V/"
+      }
     },
     {
       "id": "look-07-willow",
@@ -149,7 +176,11 @@
         }
       ],
       "plus_size_surcharge_ngn": 30000,
-      "instagram_url": "https://www.instagram.com/p/Dax63dijDHW/"
+      "instagram_url": "https://www.instagram.com/p/Dax63dijDHW/",
+      "instagram_urls": {
+        "primary_post": "https://www.instagram.com/p/Dax63dijDHW/",
+        "variant_post": "https://www.instagram.com/p/Daxj6JiM_3a/"
+      }
     },
     {
       "id": "look-08-pearl-linen-set",
@@ -171,7 +202,12 @@
         }
       ],
       "plus_size_surcharge_ngn": 30000,
-      "instagram_url": "https://www.instagram.com/p/DayIDfYDGIN/"
+      "instagram_url": "https://www.instagram.com/p/DayIDfYDGIN/",
+      "instagram_urls": {
+        "primary_post": "https://www.instagram.com/p/DayIDfYDGIN/",
+        "reel": "https://www.instagram.com/reel/Dax-T3yMm4b/",
+        "variant_post": "https://www.instagram.com/p/Dax9W9_DCBu/"
+      }
     },
     {
       "id": "look-09-jazmeena-kaftan",
@@ -192,7 +228,12 @@
         }
       ],
       "plus_size_surcharge_ngn": null,
-      "instagram_url": "https://www.instagram.com/p/Da0NtbajJ-O/"
+      "instagram_url": "https://www.instagram.com/p/Da0NtbajJ-O/",
+      "instagram_urls": {
+        "primary_post": "https://www.instagram.com/p/Da0NtbajJ-O/",
+        "reel": "https://www.instagram.com/reel/Da0HYrJs7jP/",
+        "variant_post": "https://www.instagram.com/p/Da0HIHWDH8t/"
+      }
     },
     {
       "id": "look-10-peony-set",
@@ -210,15 +251,20 @@
           "name": "Chiffon Veil",
           "price_ngn": 10000,
           "optional": null
+        },
+        {
+          "name": "Cap",
+          "price_ngn": 45000,
+          "optional": null
         }
       ],
-      "extra_accessory": {
-        "name": "Cap",
-        "price_ngn": 45000,
-        "optional": null
-      },
       "plus_size_surcharge_ngn": null,
-      "instagram_url": "https://www.instagram.com/p/Da0d5zIjPLE/"
+      "instagram_url": "https://www.instagram.com/p/Da0d5zIjPLE/",
+      "instagram_urls": {
+        "primary_post": "https://www.instagram.com/p/Da0d5zIjPLE/",
+        "reel": "https://www.instagram.com/reel/Da0cBnZMEQT/",
+        "variant_post": "https://www.instagram.com/p/Da0W9D5DACb/"
+      }
     },
     {
       "id": "look-11-olive-set",
@@ -236,15 +282,19 @@
           "name": "Chiffon Veil",
           "price_ngn": 10000,
           "optional": null
+        },
+        {
+          "name": "Cap",
+          "price_ngn": 45000,
+          "optional": null
         }
       ],
-      "extra_accessory": {
-        "name": "Cap",
-        "price_ngn": 45000,
-        "optional": null
-      },
       "plus_size_surcharge_ngn": null,
-      "instagram_url": "https://www.instagram.com/p/Da0wQC1MsOk/"
+      "instagram_url": "https://www.instagram.com/p/Da0wQC1MsOk/",
+      "instagram_urls": {
+        "primary_post": "https://www.instagram.com/p/Da0wQC1MsOk/",
+        "reel": "https://www.instagram.com/reel/Da0wB_RMhED/"
+      }
     },
     {
       "id": "look-12-blossom",
@@ -265,12 +315,18 @@
         }
       ],
       "plus_size_surcharge_ngn": null,
-      "instagram_url": "https://www.instagram.com/p/DbEGWBQjBDk/"
+      "instagram_url": "https://www.instagram.com/p/DbEGWBQjBDk/",
+      "instagram_urls": {
+        "primary_post": "https://www.instagram.com/p/DbEGWBQjBDk/",
+        "reel": "https://www.instagram.com/reel/DbEQ8BWsbF_/",
+        "variant_post": "https://www.instagram.com/p/DbERKwqDJlU/"
+      }
     }
   ],
   "notes": {
     "source": "Product facts and prices transcribed from supplied Instagram caption extraction. Verify with the brand before any commercial use.",
     "media": "Original product photography was not available; placeholders are intentional.",
     "missing": "Sizing, availability, delivery and official ordering details were not stated."
-  }
+  },
+  "source_note": "All product facts are transcribed from the supplied extraction of 33 public Instagram post and reel captions. No official brand catalogue or inactive website was used."
 }
