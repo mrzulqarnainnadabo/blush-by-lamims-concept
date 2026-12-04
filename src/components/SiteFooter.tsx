@@ -1,48 +1,78 @@
 import Link from "next/link";
+import Image from "next/image";
 
 export function SiteFooter() {
   return (
     <footer className="border-t border-border bg-surface">
       <div className="mx-auto max-w-6xl px-5 py-12 md:px-8">
-        <div className="mb-10 border border-border bg-blush/25 px-5 py-5 text-sm leading-relaxed text-ink">
-          <p className="font-medium">Independent editorial concept</p>
+        <div className="mb-8 rounded-sm border border-border bg-blush/25 px-5 py-4 text-sm leading-relaxed text-ink">
+          <p className="font-medium">Independent concept only</p>
           <p className="mt-1 text-muted">
-            This is an independent design study, not an official Blush by Lamims website, store or authorised sales channel. It does not process orders or payments. Product prices are transcribed from the collection&apos;s Instagram captions; please confirm all details directly with the brand.
+            This is a private design and research concept. It is{" "}
+            <strong>not</strong> an official Blush by Lamims store, website, or
+            authorised sales channel. No payment processing is available. Product
+            information was extracted from publicly accessible Instagram captions
+            for educational and design exploration purposes.
           </p>
         </div>
 
-        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.2fr_1fr_1fr]">
-          <div>
-            <p className="font-serif text-2xl">Whispers of Summer</p>
-            <p className="mt-2 text-[10px] uppercase tracking-[.18em] text-muted">An independent editorial study · 2026</p>
-          </div>
-
-          <div>
-            <p className="eyebrow">Explore</p>
-            <div className="mt-4 flex flex-col gap-3 text-sm text-muted">
-              <Link href="/collection" className="hover:text-ink">The collection</Link>
-              <Link href="/about" className="hover:text-ink">About this concept</Link>
-              <a href="https://www.instagram.com/blush_by_lamims/" target="_blank" rel="noopener noreferrer" className="hover:text-ink">Instagram campaign source ↗</a>
-              <a href="https://blushbylamims.ng/" target="_blank" rel="noopener noreferrer" className="hover:text-ink">Official brand website ↗</a>
+        <div className="flex flex-col gap-8 md:flex-row md:items-start md:justify-between">
+          <div className="flex items-start gap-4">
+            <Image
+              src="/logo-blush-by-lamims.jpg"
+              alt="Blush by Lamims"
+              width={48}
+              height={48}
+              className="h-12 w-12 object-contain"
+            />
+            <div>
+              <p className="font-[family-name:var(--font-playfair)] text-lg">
+                Blush by Lamims
+              </p>
+              <p className="mt-1 text-sm text-muted">
+                Whispers of Summer 2026 · Independent editorial concept
+              </p>
             </div>
           </div>
 
-          <div>
-            <p className="eyebrow">Official brand contact</p>
-            <div className="mt-4 flex flex-col gap-3 text-sm text-muted">
-              <a href="tel:+2348151111177" className="hover:text-ink">+234 815 111 1177</a>
-              <a href="tel:+2349160228878" className="hover:text-ink">+234 916 022 8878</a>
-              <a href="mailto:orders@blushbylamims.ng" className="hover:text-ink">orders@blushbylamims.ng</a>
-              <a href="mailto:officialblushbylamims@gmail.com" className="hover:text-ink">officialblushbylamims@gmail.com</a>
-              <p className="max-w-xs leading-6">Uche Secondus Street, Wuye, Abuja, Nigeria. After Wuye Police Station, opposite Boya Plaza, La Primera Residence.</p>
-              <a href="https://blushbylamims.ng/contact/" target="_blank" rel="noopener noreferrer" className="text-[10px] uppercase tracking-[.16em] underline underline-offset-4">Official contact page ↗</a>
-            </div>
+          <div className="flex flex-col gap-2 text-sm text-muted">
+            <Link href="/collection" className="hover:text-ink">
+              View collection
+            </Link>
+            <Link href="/about" className="hover:text-ink">
+              About this concept
+            </Link>
+            <a
+              href="https://www.instagram.com/blush_by_lamims/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-ink"
+            >
+              Instagram source
+            </a>
+            <a
+              href="https://blushbylamims.ng/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-ink"
+            >
+              Official website (brand)
+            </a>
           </div>
         </div>
 
-        <p className="mt-12 border-t border-border pt-5 text-[10px] leading-5 text-muted">
-          Product details and prices: supplied Instagram caption research, 4 December 2026. Contact details: official brand website. This concept is not an official ordering channel.
-        </p>
+        <div className="mt-10 border-t border-border pt-6 text-xs text-muted">
+          <p>
+            Brand contact (from official site): orders@blushbylamims.ng · +234
+            815 111 1177 · Uche Secondus Street, Wuye, Abuja
+          </p>
+          <p className="mt-2">
+            Source data extracted 4 Dec 2026 from public Instagram captions.
+            Photography placeholders only — original product media could not be
+            downloaded under platform restrictions. Logo supplied by project
+            owner for concept use.
+          </p>
+        </div>
       </div>
     </footer>
   );
