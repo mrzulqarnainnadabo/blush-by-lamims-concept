@@ -17,7 +17,7 @@ export default async function ProductPage({params}:{params:Promise<{id:string}>}
    <div className="py-2"><p className="eyebrow">{product.category}</p><h1 className="mt-4 font-serif text-5xl leading-[1.02] md:text-6xl">{product.product_name}</h1><p className="mt-5 text-xl">{formatNGN(product.price_ngn)}</p><p className="mt-7 text-sm leading-7 text-muted">{product.materials_and_design}</p><div className="mt-8 border-y border-border py-5"><p className="eyebrow">Available colour references</p><div className="mt-3 flex flex-wrap gap-2">{product.colours.map(c=><span key={c} className="border border-border px-3 py-2 text-xs capitalize">{c}</span>)}</div></div>
     <div className="mt-7 text-xs leading-6 text-muted"><p>Price shown is the caption-listed base price. Standard sizing, stock and delivery details were not stated in the source material.</p>{product.plus_size_surcharge_ngn!==null&&<p className="mt-2">The source caption states a ₦30,000 surcharge for sizes 18UK / 16US and above.</p>}</div>
     <div className="mt-8"><ProductEnquiry product={product}/></div>
-    <a href={product.instagram_url} target="_blank" rel="noreferrer" className="mt-7 inline-block text-[10px] uppercase tracking-widest underline underline-offset-4">View original Instagram caption ↗</a>
+    <div className="mt-7 flex flex-wrap gap-x-5 gap-y-3">{sourceLinks.map(([kind,url])=><a key={kind} href={url} target="_blank" rel="noreferrer" className="text-[10px] uppercase tracking-widest underline underline-offset-4">Original {kind.replace("_"," ")} ↗</a>)}</div>
    </div>
   </div>
  </div>;
