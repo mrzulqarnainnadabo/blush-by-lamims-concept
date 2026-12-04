@@ -7,7 +7,9 @@ export function ProductEnquiry({product}:{product:Product}){
  const [plus,setPlus]=useState(false),[veil,setVeil]=useState(false),[cap,setCap]=useState(false);
  const [size,setSize]=useState(""),[name,setName]=useState("");
  const hasPlus=product.plus_size_surcharge_ngn!==null;
- const total=useMemo(()=>product.price_ngn+(plus?(product.plus_size_surcharge_ngn??0):0)+(veil?10000:0)+(cap?45000:0),[product,plus,veil,cap]);
+ const veilAccessory=product.accessories.find(a=>a.name.toLowerCase().includes("veil"));
+ const capAccessory=product.accessories.find(a=>a.name.toLowerCase()==="cap");
+ const total=useMemo(()=>product.price_ngn+(plus?(product.plus_size_surcharge_ngn??0):0)+(veil?(veilAccessory?.price_ngn??0):0)+(cap?(capAccessory?.price_ngn??0):0),[product,plus,veil,cap,veilAccessory,capAccessory]);
  const message=["Hello, I would like to enquire about "+product.product_name+".","Colour: "+colour,"Plus-size surcharge: "+(plus?"Please confirm":"Not selected"),"Chiffon veil: "+(veil?"Please confirm / add":"Not selected"),"Cap: "+(cap?"Please confirm / add":"Not selected"),"Size or fit note: "+(size||"To be discussed"),"Name: "+(name||"Not provided"),"Indicative selection total: "+formatNGN(total),"Please confirm current availability, sizing, accessory requirements and final price."].join("\n");
  return <section className="border-t border-border pt-7"><p className="eyebrow">Make an enquiry</p><h2 className="mt-2 font-serif text-3xl">Make it yours.</h2>
   <label className="mt-7 block text-xs uppercase tracking-widest">Colour</label><div className="mt-3 flex flex-wrap gap-2">{product.colours.map(c=><button type="button" key={c} onClick={()=>setColour(c)} className={"border px-4 py-2 text-sm capitalize "+(colour===c?"border-ink bg-ink text-white":"border-border")}>{c}</button>)}</div>
