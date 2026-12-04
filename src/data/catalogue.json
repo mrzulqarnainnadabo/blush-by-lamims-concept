@@ -1,0 +1,332 @@
+{
+  "collection": "Whispers of Summer 2026",
+  "brand": "Blush by Lamims",
+  "instagram_profile": "https://www.instagram.com/blush_by_lamims/",
+  "extraction_date": "2026-12-04",
+  "products": [
+    {
+      "id": "look-01-iris-linen-set",
+      "look_number": 1,
+      "product_name": "Iris Linen Set",
+      "category": "Linen Set",
+      "price_ngn": 280000,
+      "colours": [
+        "off white",
+        "peach"
+      ],
+      "materials_and_design": "Quiet confidence, tailored in linen.",
+      "accessories": [
+        {
+          "name": "Chiffon Veil",
+          "price_ngn": 10000,
+          "optional": true
+        }
+      ],
+      "plus_size_surcharge_ngn": 30000,
+      "instagram_url": "https://www.instagram.com/p/Das08ZRDB73/",
+      "instagram_urls": {
+        "primary_post": "https://www.instagram.com/p/Das08ZRDB73/",
+        "reel": "https://www.instagram.com/reel/DaszuJis_QP/",
+        "variant_post": "https://www.instagram.com/p/DasyETIDFrm/"
+      }
+    },
+    {
+      "id": "look-02-lavenda-set",
+      "look_number": 2,
+      "product_name": "The Lavenda Set",
+      "category": "Set",
+      "price_ngn": 285000,
+      "colours": [
+        "powder yellow",
+        "off white"
+      ],
+      "materials_and_design": "Crafted from luxurious organza and Chantilly lace, embellished with sequins and hand-beaded details.",
+      "accessories": [
+        {
+          "name": "Chiffon Veil",
+          "price_ngn": 10000,
+          "optional": true
+        }
+      ],
+      "plus_size_surcharge_ngn": 30000,
+      "instagram_url": "https://www.instagram.com/p/Das-DdHDJLl/",
+      "instagram_urls": {
+        "primary_post": "https://www.instagram.com/p/Das-DdHDJLl/",
+        "variant_post": "https://www.instagram.com/p/Das73urDJJB/"
+      }
+    },
+    {
+      "id": "look-03-lumi-kaftan",
+      "look_number": 3,
+      "product_name": "Lumi Kaftan",
+      "category": "Kaftan",
+      "price_ngn": 285000,
+      "colours": [
+        "blush pink",
+        "teal"
+      ],
+      "materials_and_design": "Beautifully crafted from silk and lace, elevated with intricate fabric manipulation.",
+      "accessories": [
+        {
+          "name": "Chiffon Veil",
+          "price_ngn": 10000,
+          "optional": true
+        }
+      ],
+      "plus_size_surcharge_ngn": 30000,
+      "instagram_url": "https://www.instagram.com/p/Dau72__Maqn/",
+      "instagram_urls": {
+        "primary_post": "https://www.instagram.com/p/Dau72__Maqn/",
+        "reel": "https://www.instagram.com/reel/DauyE3zMCwX/",
+        "variant_post": "https://www.instagram.com/p/Dauwmv2sJbi/"
+      }
+    },
+    {
+      "id": "look-04-meadow-boubou",
+      "look_number": 4,
+      "product_name": "Meadow Boubou",
+      "category": "Boubou",
+      "price_ngn": 285000,
+      "colours": [
+        "blush pink",
+        "teal"
+      ],
+      "materials_and_design": "Luxurious silk organza with exquisite beaded floral lace in a striking red pattern.",
+      "accessories": [
+        {
+          "name": "Chiffon Veil",
+          "price_ngn": 10000,
+          "optional": true
+        }
+      ],
+      "plus_size_surcharge_ngn": 30000,
+      "instagram_url": "https://www.instagram.com/p/DavLUK4DCWQ/",
+      "instagram_urls": {
+        "primary_post": "https://www.instagram.com/p/DavLUK4DCWQ/",
+        "reel": "https://www.instagram.com/reel/DavHHfoMYNv/",
+        "variant_post": "https://www.instagram.com/p/DavB6zTjEV7/"
+      }
+    },
+    {
+      "id": "look-05-camellia-set",
+      "look_number": 5,
+      "product_name": "Camellia Set",
+      "category": "Set",
+      "price_ngn": 350000,
+      "colours": [
+        "blush pink",
+        "teal"
+      ],
+      "materials_and_design": "Luxurious organza and tapeta, laser-cut fabric manipulation, sequins and crystal stones.",
+      "accessories": [
+        {
+          "name": "Chiffon Veil",
+          "price_ngn": 10000,
+          "optional": true
+        }
+      ],
+      "plus_size_surcharge_ngn": 30000,
+      "instagram_url": "https://www.instagram.com/p/DavnUTKjHXn/",
+      "instagram_urls": {
+        "primary_post": "https://www.instagram.com/p/DavnUTKjHXn/",
+        "reel": "https://www.instagram.com/reel/DavjrJeMUp9/"
+      }
+    },
+    {
+      "id": "look-06-queen-of-the-night-and-dawn",
+      "look_number": 6,
+      "product_name": "Queen of the Night and Dawn",
+      "category": "Silhouette / Cape Set",
+      "price_ngn": 255000,
+      "colours": [
+        "blush peach",
+        "black"
+      ],
+      "materials_and_design": "One silhouette. Two identities. The ethereal Dawn and captivating Queen of the Night share a dramatic cape.",
+      "accessories": [
+        {
+          "name": "Chiffon Veil",
+          "price_ngn": 10000,
+          "optional": true
+        }
+      ],
+      "plus_size_surcharge_ngn": 30000,
+      "instagram_url": "https://www.instagram.com/p/DaxgJsjjNmA/",
+      "instagram_urls": {
+        "primary_post": "https://www.instagram.com/p/DaxgJsjjNmA/",
+        "reel": "https://www.instagram.com/reel/DaxSnk_se8V/"
+      }
+    },
+    {
+      "id": "look-07-willow",
+      "look_number": 7,
+      "product_name": "Willow",
+      "category": "2-Piece Boubou",
+      "price_ngn": 255000,
+      "colours": [
+        "powder yellow",
+        "hot pink"
+      ],
+      "materials_and_design": "A beautifully draped chiffon two-piece boubou with sequins and crystal stone embellishments.",
+      "accessories": [
+        {
+          "name": "Chiffon Veil",
+          "price_ngn": 10000,
+          "optional": true
+        }
+      ],
+      "plus_size_surcharge_ngn": 30000,
+      "instagram_url": "https://www.instagram.com/p/Dax63dijDHW/",
+      "instagram_urls": {
+        "primary_post": "https://www.instagram.com/p/Dax63dijDHW/",
+        "variant_post": "https://www.instagram.com/p/Daxj6JiM_3a/"
+      }
+    },
+    {
+      "id": "look-08-pearl-linen-set",
+      "look_number": 8,
+      "product_name": "Pearl Linen Set",
+      "category": "Linen Set",
+      "price_ngn": 285000,
+      "colours": [
+        "red",
+        "mint green",
+        "peach"
+      ],
+      "materials_and_design": "Premium linen finished with delicate pearl and crystal stone draping.",
+      "accessories": [
+        {
+          "name": "Chiffon Veil",
+          "price_ngn": 10000,
+          "optional": true
+        }
+      ],
+      "plus_size_surcharge_ngn": 30000,
+      "instagram_url": "https://www.instagram.com/p/DayIDfYDGIN/",
+      "instagram_urls": {
+        "primary_post": "https://www.instagram.com/p/DayIDfYDGIN/",
+        "reel": "https://www.instagram.com/reel/Dax-T3yMm4b/",
+        "variant_post": "https://www.instagram.com/p/Dax9W9_DCBu/"
+      }
+    },
+    {
+      "id": "look-09-jazmeena-kaftan",
+      "look_number": 9,
+      "product_name": "Jazmeena Kaftan",
+      "category": "Kaftan",
+      "price_ngn": 280000,
+      "colours": [
+        "blue",
+        "off white"
+      ],
+      "materials_and_design": "Airy chiffon with luxurious lace trimming and hand-beaded details.",
+      "accessories": [
+        {
+          "name": "Chiffon Veil",
+          "price_ngn": 10000,
+          "optional": null
+        }
+      ],
+      "plus_size_surcharge_ngn": null,
+      "instagram_url": "https://www.instagram.com/p/Da0NtbajJ-O/",
+      "instagram_urls": {
+        "primary_post": "https://www.instagram.com/p/Da0NtbajJ-O/",
+        "reel": "https://www.instagram.com/reel/Da0HYrJs7jP/",
+        "variant_post": "https://www.instagram.com/p/Da0HIHWDH8t/"
+      }
+    },
+    {
+      "id": "look-10-peony-set",
+      "look_number": 10,
+      "product_name": "Peony Set",
+      "category": "Set",
+      "price_ngn": 285000,
+      "colours": [
+        "black",
+        "off white"
+      ],
+      "materials_and_design": "Premium organza and silk, delicately embellished with shimmering stones and pearl tassels.",
+      "accessories": [
+        {
+          "name": "Chiffon Veil",
+          "price_ngn": 10000,
+          "optional": null
+        },
+        {
+          "name": "Cap",
+          "price_ngn": 45000,
+          "optional": null
+        }
+      ],
+      "plus_size_surcharge_ngn": null,
+      "instagram_url": "https://www.instagram.com/p/Da0d5zIjPLE/",
+      "instagram_urls": {
+        "primary_post": "https://www.instagram.com/p/Da0d5zIjPLE/",
+        "reel": "https://www.instagram.com/reel/Da0cBnZMEQT/",
+        "variant_post": "https://www.instagram.com/p/Da0W9D5DACb/"
+      }
+    },
+    {
+      "id": "look-11-olive-set",
+      "look_number": 11,
+      "product_name": "Olive Set",
+      "category": "Set",
+      "price_ngn": 290000,
+      "colours": [
+        "olive/white",
+        "powder blue/yellow"
+      ],
+      "materials_and_design": "Intricate fabric manipulation transforms every detail into wearable art.",
+      "accessories": [
+        {
+          "name": "Chiffon Veil",
+          "price_ngn": 10000,
+          "optional": null
+        },
+        {
+          "name": "Cap",
+          "price_ngn": 45000,
+          "optional": null
+        }
+      ],
+      "plus_size_surcharge_ngn": null,
+      "instagram_url": "https://www.instagram.com/p/Da0wQC1MsOk/",
+      "instagram_urls": {
+        "primary_post": "https://www.instagram.com/p/Da0wQC1MsOk/",
+        "reel": "https://www.instagram.com/reel/Da0wB_RMhED/"
+      }
+    },
+    {
+      "id": "look-12-blossom",
+      "look_number": 12,
+      "product_name": "Blossom",
+      "category": "Boubou",
+      "price_ngn": 255000,
+      "colours": [
+        "teal",
+        "off white"
+      ],
+      "materials_and_design": "An intricate play of ropes and sculpted rose petals with stones.",
+      "accessories": [
+        {
+          "name": "Chiffon Veil",
+          "price_ngn": 10000,
+          "optional": null
+        }
+      ],
+      "plus_size_surcharge_ngn": null,
+      "instagram_url": "https://www.instagram.com/p/DbEGWBQjBDk/",
+      "instagram_urls": {
+        "primary_post": "https://www.instagram.com/p/DbEGWBQjBDk/",
+        "reel": "https://www.instagram.com/reel/DbEQ8BWsbF_/",
+        "variant_post": "https://www.instagram.com/p/DbERKwqDJlU/"
+      }
+    }
+  ],
+  "notes": {
+    "source": "Product facts and prices transcribed from supplied Instagram caption extraction. Verify with the brand before any commercial use.",
+    "media": "Original product photography was not available; placeholders are intentional.",
+    "missing": "Sizing, availability, delivery and official ordering details were not stated."
+  },
+  "source_note": "All product facts are transcribed from the supplied extraction of 33 public Instagram post and reel captions. No official brand catalogue or inactive website was used."
+}
