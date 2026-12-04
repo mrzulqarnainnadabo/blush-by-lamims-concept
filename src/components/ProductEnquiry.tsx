@@ -74,7 +74,7 @@ export function ProductEnquiry({ product }: { product: Product }) {
             className="mt-1 accent-[#765347]"
           />
           <span>
-            My size may fall within the caption's plus-size surcharge range
+            My size may fall within the caption&apos;s plus-size surcharge range
             <span className="mt-1 block text-xs leading-5 text-muted">
               +{formatNGN(product.plus_size_surcharge_ngn)} for sizes 18UK / 16US and above, as stated in the Instagram caption. Please confirm sizing with the brand.
             </span>

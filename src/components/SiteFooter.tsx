@@ -7,7 +7,7 @@ export function SiteFooter() {
         <div className="mb-10 border border-border bg-blush/25 px-5 py-5 text-sm leading-relaxed text-ink">
           <p className="font-medium">Independent editorial concept</p>
           <p className="mt-1 text-muted">
-            This is an independent design study, not an official Blush by Lamims website, store or authorised sales channel. It does not process orders or payments. Product prices are transcribed from the collection's Instagram captions; please confirm all details directly with the brand.
+            This is an independent design study, not an official Blush by Lamims website, store or authorised sales channel. It does not process orders or payments. Product prices are transcribed from the collection&apos;s Instagram captions; please confirm all details directly with the brand.
           </p>
         </div>
 
